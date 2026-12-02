@@ -23,7 +23,7 @@ If we cannot deliver a working licence for the product you bought, you get a ful
 Email contact@otickets.shop with your order number and the email address used at checkout, and tell us what went wrong.
 
 **Processing**
-Approved refunds are returned to the original payment method. Banks usually take 5 to 10 business days to show the refund. [Confirm]
+Approved refunds are returned to the original payment method through Shopify Payments. Banks usually take 5 to 10 business days to show the refund. [Confirm]
 
 **Contact**
 Email contact@otickets.shop or call +1 (907) 622-1000.
@@ -69,7 +69,7 @@ Licence details are sent by email within 24 hours of payment. Our team helps wit
 Your use of the software is also governed by Intuit's own licence terms. Intuit may change or end services for older versions, such as support, payroll or bank feeds. Check Intuit's current policy before you buy.
 
 **5. Prices and payment**
-Prices are shown in US dollars and any taxes are shown at checkout. Payments are processed through Shopify's secure checkout.
+Prices are shown in US dollars and any taxes are shown at checkout. Payments are processed by Shopify Payments through Shopify's secure checkout. We do not see or store your full card details.
 
 **6. One-time purchase**
 Each purchase is a one-time payment for the licence you chose. There is no subscription and no automatic renewal.
@@ -102,7 +102,7 @@ contact@otickets.shop, +1 (907) 622-1000, [business address, same as in Settings
 Recommended: in Settings -> Policies use "Create from template" for the Privacy policy AFTER the store name is set to otickets, then review it (this is what moulay.site does). If you prefer the short version, use this:
 
 **Information we collect**
-Contact details (name, email, phone), order details, billing and payment details handled by the payment provider, and basic device and usage data from the website.
+Contact details (name, email, phone), order details, billing and payment details handled by Shopify Payments, and basic device and usage data from the website.
 
 **How we use your information**
 To process and deliver your order, provide support, prevent fraud, meet legal obligations, and improve the website.
@@ -111,7 +111,7 @@ To process and deliver your order, provide support, prevent fraud, meet legal ob
 We share information only with service providers we need to run the store, such as Shopify and payment providers, and where the law requires it. [Confirm: "We do not sell your personal information."]
 
 **Data protection**
-Payment card details are handled by the payment provider and are not stored by us.
+Payment card details are handled by Shopify Payments and are not stored by us.
 
 **Your rights**
 You can ask to access, correct or delete your personal information, or to opt out of marketing, by emailing contact@otickets.shop.
